@@ -1,0 +1,129 @@
+complaint_type,requests,median_hours,group
+Illegal Parking,16619,1.4111111111111112,Other
+Heat/Hot Water,11830,54.071250000000006,High volume + long resolution
+Noise - Residential,8620,1.2838888888888889,Other
+Blocked Driveway,4888,1.4919444444444445,Other
+Unsanitary Condition,4373,54.071250000000006,High volume + long resolution
+Abandoned Vehicle,2624,2.7119444444444443,Other
+Plumbing,2576,54.071250000000006,High volume + long resolution
+Noise - Street/Sidewalk,2359,1.1668055555555554,Other
+Paint/Plaster,2316,54.071250000000006,High volume + long resolution
+Street Condition,2111,21.657222222222224,Other
+Water Leak,1976,54.071250000000006,High volume + long resolution
+Noise,1956,26.57111111111111,Other
+Door/Window,1654,54.071250000000006,High volume + long resolution
+Street Light Condition,1571,32.4,Other
+Dirty Condition,1522,41.58958333333333,Other
+Traffic Signal Condition,1471,2.5416666666666665,Other
+General,1427,54.071250000000006,High volume + long resolution
+Noise - Commercial,1408,1.0072222222222222,Other
+Encampment,1405,5.946111111111111,Other
+Electric,1261,54.071250000000006,High volume + long resolution
+Missed Collection,1208,30.65861111111111,Other
+Water Maintenance,1183,3.0458333333333334,Other
+Homeless Person Assistance,1093,6.910277777777778,Other
+General Construction/Plumbing,1071,13.487916666666667,Other
+Sewer Maintenance,1012,2.86625,Other
+Illegal Dumping,954,42.86472222222222,Other
+Flooring/Stairs,894,54.071250000000006,High volume + long resolution
+Noise - Vehicle,885,1.1680555555555556,Other
+Appliance,844,54.071250000000006,High volume + long resolution
+Damaged Tree,773,19.60333333333333,Other
+Rodent,749,52.20194444444444,High volume + long resolution
+Building/Use,707,46.677847222222226,Other
+Traffic,692,0.44055555555555553,Other
+Sidewalk Condition,673,54.071250000000006,Other
+Consumer Complaint,671,26.163333333333334,Other
+Vendor Enforcement,616,0.3290277777777778,Other
+Elevator,591,22.740138888888886,Other
+Non-Emergency Police Matter,540,1.3875,Other
+For Hire Vehicle Complaint,523,46.42111111111111,Other
+Safety,508,54.071250000000006,Other
+Maintenance Or Facility,444,22.06972222222222,Other
+Obstruction,436,29.381666666666668,Other
+Food Establishment,423,54.071250000000006,Other
+Lead,406,50.25194444444445,Other
+Air Quality,358,20.816111111111113,Other
+Animal-Abuse,334,2.326111111111111,Other
+Graffiti,317,15.9275,Other
+Panhandling,310,0.8983333333333333,Other
+Taxi Complaint,287,51.65777777777778,Other
+Indoor Air Quality,286,47.70027777777778,Other
+Overgrown Tree/Branches,286,54.071250000000006,Other
+Residential Disposal Complaint,268,30.171944444444446,Other
+Street Sweeping Complaint,258,44.24527777777778,Other
+Dead Animal,251,30.510277777777777,Other
+Root/Sewer/Sidewalk Condition,246,5.344444444444444,Other
+Curb Condition,242,54.071250000000006,Other
+Lost Property,219,43.07541666666667,Other
+Smoking Or Vaping,212,54.071250000000006,Other
+Derelict Vehicles,205,15.7,Other
+Dead/Dying Tree,188,53.512152777777786,Other
+Real Time Enforcement,170,8.046944444444444,Other
+Street Sign - Dangling,163,54.071250000000006,Other
+Street Sign - Damaged,156,50.950694444444444,Other
+Illegal Posting,151,25.1425,Other
+Drug Activity,146,1.3793055555555556,Other
+Animal In A Park,135,2.868611111111111,Other
+Highway Condition,132,37.642916666666665,Other
+Cannabis Retailer,121,54.071250000000006,Other
+Boilers,118,54.071250000000006,Other
+Food Poisoning,112,43.24388888888889,Other
+Illegal Tree Damage,108,49.225833333333334,Other
+Street Sign - Missing,106,41.21472222222222,Other
+Litter Basket Request,105,42.32513888888889,Other
+Outside Building,104,54.071250000000006,Other
+Broken Parking Meter,103,44.858333333333334,Other
+Noise - Park,93,1.0305555555555554,Other
+Electrical,81,54.071250000000006,Other
+Special Projects Inspection Team (Spit),79,54.071250000000006,Other
+Drinking,76,1.4444444444444444,Other
+Sanitation Worker Or Vehicle Complaint,70,54.071250000000006,Other
+Unsanitary Animal Pvt Property,67,49.07722222222222,Other
+Emergency Response Team (Ert),62,54.071250000000006,Other
+Water Conservation,55,12.638333333333334,Other
+Abandoned Bike,53,46.38722222222222,Other
+Hazardous Material,53,2.117916666666667,Other
+Bike/Roller/Skate,51,1.4352777777777779,Other
+Dumpster Complaint,48,42.52027777777778,Other
+Outdoor Dining,45,54.071250000000006,Other
+Unleashed Dog,44,33.778055555555554,Other
+Commercial Disposal Complaint,41,0.375,Other
+Unsanitary Pigeon Condition,38,44.20430555555556,Other
+Litter Basket Complaint,36,37.56194444444445,Other
+Urinating In Public,35,1.6152777777777778,Other
+Bus Stop Shelter Complaint,34,29.940833333333334,Other
+Wood Pile Remaining,34,20.90972222222222,Other
+Day Care,32,24.235555555555557,Other
+Water Quality,32,15.347638888888888,Other
+Noise - House Of Worship,28,1.451111111111111,Other
+Violation Of Park Rules,28,1.3266666666666667,Other
+Industrial Waste,21,9.890277777777778,Other
+Investigations And Discipline (Iad),21,33.92166666666667,Other
+Green Infrastructure,20,54.071250000000006,Other
+Asbestos,18,51.904583333333335,Other
+Green Taxi Complaint,18,28.645694444444445,Other
+Illegal Fireworks,18,2.7519444444444447,Other
+Bike Rack,16,24.4675,Other
+Best/Site Safety,14,8.889027777777777,Other
+Ferry Inquiry,14,42.766111111111115,Other
+Bus Stop Shelter Placement,13,4.510694444444445,Other
+Beach/Pool/Sauna Complaint,12,31.583750000000002,Other
+E-Scooter,10,10.532777777777778,Other
+Bridge Condition,9,17.005833333333335,Other
+Drinking Water,9,54.071250000000006,Other
+Illegal Animal Kept As Pet,9,52.05569444444444,Other
+Mold,8,51.48986111111111,Other
+Linknyc,5,54.071250000000006,Other
+Citi Bike,4,54.071250000000006,Other
+Animal Facility - No Permit,3,28.845555555555556,Other
+Cranes And Derricks,3,3.0458333333333334,Other
+Ferry Complaint,3,19.54611111111111,Other
+Ahv Inspection Unit,2,22.883333333333333,Other
+Disorderly Youth,2,0.9843055555555555,Other
+Found Property,2,18.058888888888887,Other
+Posting Advertisement,2,5.456527777777778,Other
+Public Toilet,2,16.960555555555555,Other
+Recycling Basket Complaint,2,35.113263888888895,Other
+Scaffold Safety,2,15.740694444444445,Other
+Waste Water Treatment Plant,1,1.0966666666666667,Other
