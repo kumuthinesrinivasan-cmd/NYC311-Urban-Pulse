@@ -101,8 +101,8 @@ Resolution time in hours, after outlier capping:
 | Measure | Value |
 |---|---|
 | Valid records | 64,041 |
-| Mean | 14.03 |
-| Median | 2.99 |
+| Mean | 18.3 |
+| Median | 3.04 |
 | Standard deviation | 19.41 |
 | Minimum | 0.00 |
 | Maximum | 54.12 |
