@@ -1,0 +1,25 @@
+[theme]
+base = "light"
+backgroundColor = "#F3F6FA"
+secondaryBackgroundColor = "#FCFDFE"
+textColor = "#2E4263"
+primaryColor = "#1F6F8B"
+linkColor = "#1F6F8B"
+borderColor = "#D9E1EC"
+blueColor = "#1F6F8B"
+blueTextColor = "#185A72"
+blueBackgroundColor = "#E1EFF4"
+orangeColor = "#B86E1F"
+orangeTextColor = "#935614"
+orangeBackgroundColor = "#FBEEDC"
+dataframeHeaderBackgroundColor = "#E6ECF5"
+dataframeHeaderTextColor = "#101C33"
+dataframeBorderColor = "#D9E1EC"
+metricValueFontSize = "1.8rem"
+metricValueFontWeight = 800
+baseRadius = "0.75rem"
+
+[theme.sidebar]
+backgroundColor = "#E9EEF6"
+secondaryBackgroundColor = "#FCFDFE"
+borderColor = "#D3DCE9"
