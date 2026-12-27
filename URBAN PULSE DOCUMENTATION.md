@@ -121,7 +121,8 @@ Most requests are resolved quickly, while a smaller group takes much longer. The
 Values above the upper limit were flagged for further investigation
 
 **Skewness Analysis**
-
+| Measure | Value |
+|---|---|
 | Skewness | 2.27 (strongly right-skewed) |
 | Kurtosis | 5.44 |
 
