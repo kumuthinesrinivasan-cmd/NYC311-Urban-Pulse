@@ -101,7 +101,7 @@ Resolution time in hours, after outlier capping:
 | Measure | Value |
 |---|---|
 | Valid records | 64,041 |
-| Mean | 18.3 |
+| Mean | 14.07 |
 | Median | 3.04 |
 | Standard deviation | 19.41 |
 | Minimum | 0.00 |
@@ -187,7 +187,7 @@ Interactive dashboard was developed using streamlit to explore the data.
 | Total requests | 100,000 |
 | Recorded closure | 64.04% |
 | Open requests | 35,959 |
-| Median resolution | 2.99 hours |
+| Median resolution | 3.04 hours |
 | Over 72 hours | 7.67% |
 
 ## 10. Key Insights
