@@ -244,7 +244,7 @@ Interactive dashboard was developed using streamlit to explore the data.
 
 - **GitHub repository:** https://github.com/kumuthinesrinivasan-cmd/nyc311-urban-pulse
 
-- **Notebook:** https://nbviewer.org/github/kumuthinesrinivasan-cmd/NYC311-Urban-Pulse/blob/main/NYC_DF_fixed.ipynb
+- **Notebook:** 
 
 - **Live dashboard:** https://nyc311-urban-pulse.streamlit.app/
 
